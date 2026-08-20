@@ -1,0 +1,11 @@
+<!-- Tema: Formatura (capelo de formatura) -->
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="8" fill="#9F7AFF" opacity="0.12"/>
+  <!-- Capelo -->
+  <path d="M32 14 L54 24 L32 34 L10 24 Z" fill="#9F7AFF"/>
+  <path d="M32 34 L32 44 C32 44 40 41 46 38 L44 28" fill="none" stroke="#FF5FA2" stroke-width="2.5"/>
+  <!-- Pingente -->
+  <rect x="39" y="34" width="4" height="8" rx="2" fill="#FFD166"/>
+  <!-- Brilho -->
+  <path d="M16 30 L17.5 33.5 L21 35 L17.5 36.5 L16 40 L14.5 36.5 L11 35 L14.5 33.5 Z" fill="#FFD166"/>
+</svg>

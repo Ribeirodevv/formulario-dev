@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Festivite - Crie seu convite digital</title>
+
+  <!--
+    Fontes do Google: "Baloo 2" para títulos (visual festivo)
+    e "Inter" para textos e campos do formulário.
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Folha de estilos principal do projeto -->
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+
+<body>
+  <!--
+    CONTAINER PRINCIPAL
+    Divide a tela em duas colunas: a capa (lateral esquerda)
+    e o formulário (lateral direita).
+  -->
+  <main class="container">
+
+    <!-- =====================================================
+         CAPA / SIDEBAR
+         Parte visual de apresentação da aplicação, que fica
+         fixa no lado esquerdo em telas grandes.
+    ====================================================== -->
+    <aside class="cover">
+      <!-- Logotipo da aplicação -->
+      <div class="cover-logo">
+        <img src="assets/images/logo.svg" alt="Logotipo do Festivite" />
+        <span>Festivite</span>
+      </div>
+
+      <!-- Texto de apresentação da aplicação -->
+      <div class="cover-text">
+        <h2>Crie e compartilhe<br />seu convite</h2>
+        <p>
+          Dê vida aos seus eventos com os convites digitais
+          personalizados da Festivite.
+        </p>
+      </div>
+
+      <!-- Ilustração de festa (arquivo SVG) -->
+      <img
+        class="cover-illustration"
+        src="assets/images/cover.svg"
+        alt="Ilustração de pessoas se divertindo em uma festa"
+      />
+    </aside>
+
+    <!-- =====================================================
+         ÁREA DO FORMULÁRIO
+         Contém todos os campos que o usuário precisa preencher
+         para montar o convite personalizado.
+    ====================================================== -->
+    <section class="form-area">
+      <form class="invite-form" action="#" method="post" autocomplete="on">
+
+        <!-- Cabeçalho do formulário -->
+        <header class="form-header">
+          <h1>Crie seu convite</h1>
+          <p>Preencha os dados abaixo para gerar o seu convite personalizado.</p>
+        </header>
+
+        <!-- =====================================================
+             SEÇÃO 1 - SOBRE O EVENTO
+             Dados básicos do evento: nome, tipo, data, local e
+             descrição.
+        ====================================================== -->
+        <fieldset class="form-section">
+          <legend class="section-title">
+            <span class="title-icon">🎈</span>
+            Sobre o evento
+          </legend>
+
+          <!-- Nome do evento -->
+          <div class="field">
+            <label for="event-name">Nome do evento</label>
+            <input
+              type="text"
+              id="event-name"
+              name="eventName"
+              placeholder="Ex: Festa de 15 anos da Maria"
+            />
+          </div>
+
+          <!-- Tipo, data e horário em grade de 3 colunas -->
+          <div class="field-grid grid-3">
+            <div class="field">
+              <label for="event-type">Tipo de evento</label>
+              <select id="event-type" name="eventType" required>
+                <option value="">Selecione o tipo</option>
+                <option value="aniversario">Aniversário</option>
+                <option value="casamento">Casamento</option>
+                <option value="formatura">Formatura</option>
+                <option value="debutante">Debutante</option>
+                <option value="noivado">Noivado</option>
+                <option value="outro">Outro</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="event-date">Data</label>
+              <input type="date" id="event-date" name="eventDate" required />
+            </div>
+
+            <div class="field">
+              <label for="event-time">Horário</label>
+              <input type="time" id="event-time" name="eventTime" required />
+            </div>
+          </div>
+
+          <!-- Local (endereço) e cidade/estado -->
+          <div class="field">
+            <label for="event-address">Endereço</label>
+            <input
+              type="text"
+              id="event-address"
+              name="eventAddress"
+              placeholder="Rua, número, bairro..."
+            />
+          </div>
+
+          <div class="field-grid grid-2">
+            <div class="field">
+              <label for="event-city">Cidade</label>
+              <input type="text" id="event-city" name="eventCity" placeholder="Sua cidade" />
+            </div>
+
+            <div class="field">
+              <label for="event-state">Estado</label>
+              <select id="event-state" name="eventState">
+                <option value="">Selecione o estado</option>
+                <option value="AC">Acre</option>
+                <option value="AL">Alagoas</option>
+                <option value="AP">Amapá</option>
+                <option value="AM">Amazonas</option>
+                <option value="BA">Bahia</option>
+                <option value="CE">Ceará</option>
+                <option value="DF">Distrito Federal</option>
+                <option value="ES">Espírito Santo</option>
+                <option value="GO">Goiás</option>
+                <option value="MA">Maranhão</option>
+                <option value="MT">Mato Grosso</option>
+                <option value="MS">Mato Grosso do Sul</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="PA">Pará</option>
+                <option value="PB">Paraíba</option>
+                <option value="PR">Paraná</option>
+                <option value="PE">Pernambuco</option>
+                <option value="PI">Piauí</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="RN">Rio Grande do Norte</option>
+                <option value="RS">Rio Grande do Sul</option>
+                <option value="RO">Rondônia</option>
+                <option value="RR">Roraima</option>
+                <option value="SC">Santa Catarina</option>
+                <option value="SP">São Paulo</option>
+                <option value="SE">Sergipe</option>
+                <option value="TO">Tocantins</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Descrição do evento -->
+          <div class="field">
+            <label for="event-description">Descrição</label>
+            <textarea
+              id="event-description"
+              name="eventDescription"
+              rows="4"
+              placeholder="Conte um pouco sobre o seu evento e o que os convidados podem esperar..."
+            ></textarea>
+          </div>
+        </fieldset>
+
+        <!-- =====================================================
+             SEÇÃO 2 - COR PRINCIPAL
+             O usuário escolhe a cor que vai dominar o convite.
+             Usamos radios invisíveis + bolinhas estilizadas.
+        ====================================================== -->
+        <fieldset class="form-section">
+          <legend class="section-title">
+            <span class="title-icon">🎨</span>
+            Cor principal
+          </legend>
+
+          <div class="color-options" role="radiogroup" aria-label="Cor principal do convite">
+            <!-- Cada cor é um radio que, ao ser marcado, ganha destaque -->
+            <label class="color-swatch">
+              <input type="radio" name="mainColor" value="#9F7AFF" checked />
+              <span class="swatch" style="--swatch-color: #9F7AFF"></span>
+            </label>
+
+            <label class="color-swatch">
+              <input type="radio" name="mainColor" value="#FF5FA2" />
+              <span class="swatch" style="--swatch-color: #FF5FA2"></span>
+            </label>
+
+            <label class="color-swatch">
+              <input type="radio" name="mainColor" value="#FFB65C" />
+              <span class="swatch" style="--swatch-color: #FFB65C"></span>
+            </label>
+
+            <label class="color-swatch">
+              <input type="radio" name="mainColor" value="#3BE8B0" />
+              <span class="swatch" style="--swatch-color: #3BE8B0"></span>
+            </label>
+
+            <label class="color-swatch">
+              <input type="radio" name="mainColor" value="#5CC8FF" />
+              <span class="swatch" style="--swatch-color: #5CC8FF"></span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- =====================================================
+             SEÇÃO 3 - TEMA DO EVENTO
+             Escolha de um dos 5 temas com miniatura e nome.
+        ====================================================== -->
+        <fieldset class="form-section">
+          <legend class="section-title">
+            <span class="title-icon">✨</span>
+            Tema do evento
+          </legend>
+
+          <div class="theme-options" role="radiogroup" aria-label="Tema do evento">
+            <!-- Aniversário -->
+            <label class="theme-card">
+              <input type="radio" name="theme" value="aniversario" checked />
+              <span class="theme-card-body">
+                <img src="assets/images/theme-birthday.svg" alt="Tema aniversário" />
+                <strong>Aniversário</strong>
+              </span>
+            </label>
+
+            <!-- Noivado -->
+            <label class="theme-card">
+              <input type="radio" name="theme" value="noivado" />
+              <span class="theme-card-body">
+                <img src="assets/images/theme-engagement.svg" alt="Tema noivado" />
+                <strong>Noivado</strong>
+              </span>
+            </label>
+
+            <!-- Debutante -->
+            <label class="theme-card">
+              <input type="radio" name="theme" value="debutante" />
+              <span class="theme-card-body">
+                <img src="assets/images/theme-debutante.svg" alt="Tema debutante" />
+                <strong>Debutante</strong>
+              </span>
+            </label>
+
+            <!-- Casamento -->
+            <label class="theme-card">
+              <input type="radio" name="theme" value="casamento" />
+              <span class="theme-card-body">
+                <img src="assets/images/theme-wedding.svg" alt="Tema casamento" />
+                <strong>Casamento</strong>
+              </span>
+            </label>
+
+            <!-- Formatura -->
+            <label class="theme-card">
+              <input type="radio" name="theme" value="formatura" />
+              <span class="theme-card-body">
+                <img src="assets/images/theme-graduation.svg" alt="Tema formatura" />
+                <strong>Formatura</strong>
+              </span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- =====================================================
+             SEÇÃO 4 - IMAGEM DO CONVITE
+             Área de upload com um visual de "arraste e solte".
+        ====================================================== -->
+        <fieldset class="form-section">
+          <legend class="section-title">
+            <span class="title-icon">🖼️</span>
+            Imagem do convite
+          </legend>
+
+          <!-- O label vira a área clicável do envio de arquivo -->
+          <label class="upload-area" for="invite-image">
+            <input type="file" id="invite-image" name="inviteImage" accept="image/*" />
+            <span class="upload-icon">📷</span>
+            <strong>Clique para escolher ou arraste a imagem aqui</strong>
+            <span class="upload-hint">PNG ou JPG, até 5MB</span>
+          </label>
+        </fieldset>
+
+        <!-- =====================================================
+             SEÇÃO 5 - DADOS PARA CONTATO
+             Quem organiza o evento e como os convidados podem
+             entrar em contato.
+        ====================================================== -->
+        <fieldset class="form-section">
+          <legend class="section-title">
+            <span class="title-icon">📞</span>
+            Dados para contato
+          </legend>
+
+          <!-- Nome do contato -->
+          <div class="field">
+            <label for="contact-name">Nome para contato</label>
+            <input
+              type="text"
+              id="contact-name"
+              name="contactName"
+              placeholder="Ex: Maria Silva"
+              required
+            />
+          </div>
+
+          <!-- E-mail e telefone lado a lado -->
+          <div class="field-grid grid-2">
+            <div class="field">
+              <label for="contact-email">E-mail</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="contactEmail"
+                placeholder="contato@email.com"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="contact-phone">Telefone / WhatsApp</label>
+              <input
+                type="tel"
+                id="contact-phone"
+                name="contactPhone"
+                placeholder="(00) 00000-0000"
+              />
+            </div>
+          </div>
+
+          <!-- Links do evento (Instagram, site etc.) -->
+          <div class="field">
+            <label for="contact-links">Links do evento</label>
+            <textarea
+              id="contact-links"
+              name="contactLinks"
+              rows="3"
+              placeholder="Cole aqui links do evento, Instagram, site etc. Um por linha"
+            ></textarea>
+          </div>
+        </fieldset>
+
+        <!-- =====================================================
+             TERMOS DE USO
+             O usuário precisa aceitar os termos para poder
+             gerar o convite.
+        ====================================================== -->
+        <div class="terms">
+          <label class="checkbox">
+            <input type="checkbox" id="accept-terms" name="acceptTerms" required />
+            <span>Eu li e aceito os <a href="#" aria-label="Abrir termos de uso">termos de uso</a> do Festivite.</span>
+          </label>
+        </div>
+
+        <!-- Botão que envia o formulário e gera o convite -->
+        <button class="submit-button" type="submit">
+          Gerar convite
+        </button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

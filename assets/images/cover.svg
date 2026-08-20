@@ -1,0 +1,65 @@
+<!-- Ilustração da capa: palco de festa com estrelas, bandeirinhas e fogos -->
+<svg width="420" height="320" viewBox="0 0 420 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="coverGrad" x1="0" y1="0" x2="420" y2="320">
+      <stop offset="0%" stop-color="#9F7AFF"/>
+      <stop offset="55%" stop-color="#FF5FA2"/>
+      <stop offset="100%" stop-color="#FFB65C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Nuvens / brilho de fundo -->
+  <circle cx="210" cy="170" r="120" fill="#FFFFFF" opacity="0.06"/>
+
+  <!-- Bandeirinhas decorativas no topo -->
+  <path d="M20 70 L70 70 L95 78 L70 86 L20 86 Z" fill="#9F7AFF" opacity="0.8"/>
+  <path d="M95 86 L140 86 L160 94 L140 102 L95 102 Z" fill="#FF5FA2" opacity="0.8"/>
+  <path d="M160 102 L210 102 L235 110 L210 118 L160 118 Z" fill="#FFB65C" opacity="0.8"/>
+  <path d="M235 118 L290 118 L315 126 L290 134 L235 134 Z" fill="#FF5FA2" opacity="0.8"/>
+  <path d="M315 134 L370 134 L395 142 L370 150 L315 150 Z" fill="#9F7AFF" opacity="0.8"/>
+
+  <!-- Palco (arco de festa) -->
+  <path d="M110 260 L110 170 C110 120 160 90 210 90 C260 90 310 120 310 170 L310 260 Z"
+        fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M130 260 L130 178 C130 140 165 112 210 112 C255 112 290 140 290 178 L290 260 Z"
+        fill="#FFFFFF" fill-opacity="0.08"/>
+
+  <!-- Confete -->
+  <rect x="70" y="120" width="8" height="8" rx="2" transform="rotate(25 74 124)" fill="#FF5FA2"/>
+  <rect x="150" y="70" width="8" height="8" rx="2" transform="rotate(-20 154 74)" fill="#9F7AFF"/>
+  <rect x="260" y="60" width="8" height="8" rx="2" transform="rotate(40 264 64)" fill="#FFB65C"/>
+  <rect x="340" y="110" width="8" height="8" rx="2" transform="rotate(-30 344 114)" fill="#FF5FA2"/>
+  <rect x="300" y="220" width="8" height="8" rx="2" transform="rotate(15 304 224)" fill="#9F7AFF"/>
+  <rect x="80" y="210" width="8" height="8" rx="2" transform="rotate(-40 84 214)" fill="#FFB65C"/>
+
+  <!-- Estrelas de brilho -->
+  <path d="M50 60 L52.5 68 L60 70 L52.5 72 L50 80 L47.5 72 L40 70 L47.5 68 Z" fill="#FFD166"/>
+  <path d="M370 40 L372 47 L380 49 L372 51 L370 58 L368 51 L360 49 L368 47 Z" fill="#FFD166"/>
+  <path d="M395 200 L397.5 207 L405 209 L397.5 211 L395 218 L392.5 211 L385 209 L392.5 207 Z" fill="#FF5FA2"/>
+
+  <!-- Duas pessoas se divertindo (silhuetas) -->
+  <!-- Pessoa 1 -->
+  <circle cx="175" cy="180" r="18" fill="#2A2440"/>
+  <path d="M175 198 L175 250" stroke="#2A2440" stroke-width="14" stroke-linecap="round"/>
+  <path d="M163 214 L158 246" stroke="#2A2440" stroke-width="9" stroke-linecap="round"/>
+  <path d="M187 214 L192 246" stroke="#2A2440" stroke-width="9" stroke-linecap="round"/>
+  <path d="M175 200 L155 210" stroke="#2A2440" stroke-width="9" stroke-linecap="round"/>
+  <path d="M175 200 L196 208" stroke="#2A2440" stroke-width="9" stroke-linecap="round"/>
+  <!-- Pessoa 2 -->
+  <circle cx="245" cy="175" r="20" fill="#2A2440"/>
+  <path d="M245 195 L245 250" stroke="#2A2440" stroke-width="15" stroke-linecap="round"/>
+  <path d="M232 212 L226 248" stroke="#2A2440" stroke-width="10" stroke-linecap="round"/>
+  <path d="M258 212 L264 248" stroke="#2A2440" stroke-width="10" stroke-linecap="round"/>
+  <path d="M245 197 L222 208" stroke="#2A2440" stroke-width="10" stroke-linecap="round"/>
+  <path d="M245 197 L268 206" stroke="#2A2440" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Música saindo do alto-falante -->
+  <circle cx="70" cy="240" r="16" fill="#FFFFFF" opacity="0.1"/>
+  <circle cx="70" cy="240" r="8" fill="#FFFFFF" opacity="0.15"/>
+  <path d="M92 226 L100 220 L100 234 Z" fill="#FF5FA2"/>
+  <path d="M100 220 L108 214 L108 240 L100 234" fill="none" stroke="#FF5FA2" stroke-width="2"/>
+  <circle cx="102" cy="222" r="3" fill="#FF5FA2"/>
+
+  <!-- Chão -->
+  <path d="M40 260 L380 260" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="2"/>
+</svg>
